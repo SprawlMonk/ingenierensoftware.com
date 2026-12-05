@@ -20,6 +20,7 @@ const projects = [
     description:
       'Página de una consultora de IA en inglés, español y portugués, con gráficos SVG generados en JavaScript y modo oscuro.',
     stack: ['HTML', 'CSS', 'JavaScript', 'i18n'],
+    repo: 'https://github.com/SprawlMonk/I-03-Systems',
   },
   {
     title: 'Estructuras de datos y algoritmos',
