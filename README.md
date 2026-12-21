@@ -1,4 +1,4 @@
-# ingenierensoftware.com
+# ingenieroensoftware.com
 
 Portafolio personal hecho con React 19, Vite y Bootstrap 5.
 
