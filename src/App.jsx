@@ -54,7 +54,7 @@ function App() {
         </section>
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} ingenierensoftware.com</div>
+        <div className="container">© {new Date().getFullYear()} ingenieroensoftware.com</div>
       </footer>
     </>
   );
